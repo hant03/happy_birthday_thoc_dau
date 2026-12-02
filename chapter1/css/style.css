@@ -860,3 +860,7 @@ body.is-open .fab { opacity: 1; transform: none; pointer-events: auto; }
   .kid { padding: 30px 26px 26px; }
   .kid__photo { width: 260px; }
 }
+.drift--thanks .drift__c { opacity: .12; filter: none; }
+@media (max-width: 599px) {
+  .hero__castle { top: calc(var(--nav-h) + 200px); right: -6px; width: 62px; height: 70px; opacity: .55; }
+}
