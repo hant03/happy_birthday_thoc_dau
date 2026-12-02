@@ -128,10 +128,11 @@ window.CARD = {
     sign: "Bố Dự & Mẹ Duyên"
   },
 
-  // Nhạc nền: hộp nhạc tự chơi bằng Web Audio – không cần file, không vướng bản quyền
-  // (giai điệu Happy Birthday & Twinkle Twinkle Little Star thuộc phạm vi công cộng).
-  // Muốn dùng mp3 riêng: thay bằng { drive: "<ID file trên Drive>", title: "..." }.
+  // Nhạc nền: file mp3 trong chapter1/assets/music/ (phát ngầm khi mở thiệp).
+  // Chưa có file hoặc file lỗi → tự dùng hộp nhạc Web Audio (Happy Birthday &
+  // Twinkle Twinkle – phạm vi công cộng).
   music: {
+    src: "assets/music/nhac-nen.mp3",
     box: true,
     title: "Hộp nhạc Happy Birthday & Twinkle Twinkle",
     hint: "Chạm vào mèo để tắt / bật nhạc nhé!"
